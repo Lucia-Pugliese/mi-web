@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucia Pugliese</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/fotoPerfil.png" alt="Lucia Pugliese" class="foto-perfil" />
+      <h1>Lucia Pugliese</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Lucia Pugliese es una alumna de 6to año de la Escuela Superior de Comercio. En cuanto a lo académico, comenzó sus estudios en el Colegio Claret donde realizó jardín y primaria. Sus estudios secundarios fueron en la escuela Ciclo Basico Común y posteriormente eligió para ciclo superior la orientación Informática.
+          Es una persona responsable, organizada y cariñosa. Es exigente consigo misma y no se conforma hasta obtener el mejor resultado. Es terca y perseverante para conseguir lo que quiere, tiene un gran sentido de justicia y para ella no hay grises.
+        </p>
+        <p>
+          Le encanta pasar tiempo con su familia y amigos, jugar al truco, escuchar música y ver películas.
+          Realizó patinaje artístico por 12 años y luego cambio a karate.
+          A futuro planea ser ingeniera química y trabajar de lo que le gusta, aprender más idiomas como alemán, italiano y frances, viajar a paises como Alemania, Japon, Italia, entre otros y probar nuevas experiencias. 
+        </p>
+      </div>
+      <img src="recursos/fotos/foto1.png" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Imagine dragons</li>
+        <li>Sia</li>
+        <li>Musica de los 80</li>
+        <li>Adele</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>NCIS</li>
+        <li>Comedias</li>
+        <li>La Odisea</li>
+        <li>CSI</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/anecdota.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclo')">Ciclo</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Ciclo Superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Un racuerdo de jardin es jugar en el arenero a construir castillitos o hacer como que cocinabamos cosas. Cuando llegaba a mi casa siempre volviamos con 3kg de arena en el bolsillo del guardapolvo.</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin1.jpeg" alt="Foto Jardín">
+      <img src="recursos/fotos/jardin2.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Un recuerdo de primaria son las intertribus y un campamento que hicimos en 3er año.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria1.jpeg" alt="Foto Primaria">
+      <img src="recursos/fotos/primaria2.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Ciclo -->
+  <div id="ciclo" class="tab-content">
+    <h3>Etapa: Ciclo</h3>
+    <p>Un recuerdo de ciclo fue una salida al paseo de las esculturas con la profesora de plastica. Vimos y hablamos de las obras, luego hicimos un picnic y jugamos al voley.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclo1.jpeg" alt="Foto Ciclo">
+      <img src="recursos/fotos/ciclo2.jpeg" alt="Foto Ciclo">
+    </div>
+  </div>
+
+      <!-- Contenido Ciclo Superior -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Ciclo Superior</h3>
+    <p>Un recuerdo de comercio fue una vez que teniamos ed.Física a las 6 de la tarde y con una amiga nos quedamos en la escuela desde las 13:00hs hasta el horario de ir a gimnasia tomando mate, charlando y jugando con las cartas.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/superior1.jpeg" alt="Foto Comercio">
+      <img src="recursos/fotos/superior2.jpeg" alt="Foto Comercio">
+    </div>
+  </div>
+</section>
+
+<!-- CARRUSEL DE LUGARES -->
+<section class="lugares">
+  <h2>Mi recorrido al colegio</h2>
+
+  <div class="carrusel">
+    <button class="flecha anterior" onclick="cambiarImagen(-1)">❮</button>
+
+    <div class="carrusel-contenido">
+      <img id="imagenCarrusel" src="recursos/fotos/lugares/plaza.jpeg" alt="plaza">
+      <h3 id="nombreLugar">Plaza Palio</h3>
+    </div>
+
+    <button class="flecha siguiente" onclick="cambiarImagen(1)">❯</button>
+  </div>
+</section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que trabajar en equipo, a divertirme más y organizarme mejor.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que disfruten cada momento porque se pasa muy rápido y que no tengan miedo de hacer preguntas</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Los mates, las charlas con mis amigas y las partidas de truco.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cómo te ves en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>Trabajando de lo que me gusta.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estas satisfecho con la escuela?¿Cumpliste lo que esperabas?</button>
+        <div class="acordeon-contenido">
+          <p>Estoy muy satisfecha con la escuela. Pude culplir con los objetivos planteados por mi a principio de año.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estas orgulloso de tu trayectoria?</button>
+        <div class="acordeon-contenido">
+          <p>Si, estoy orgullosa de mi trayectoria.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
